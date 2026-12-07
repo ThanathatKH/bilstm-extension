@@ -1,6 +1,6 @@
 const DEFAULT_CONFIG = {
   apiUrl: "http://127.0.0.1:8000/predict",
-  threshold: 0.7,
+  threshold: 0.5,
   maxLen: 256,
   selector: "",
   autoScan: false,
